@@ -1,0 +1,7 @@
+Balancing Technique,n_bootstraps_completed,elapsed_seconds,n_optuna_trials_used
+No Balancing,5,1522.1,50
+SMOTE,5,1531.0,50
+ADASYN,5,1592.7,50
+Tomek-Link,5,1064.4,50
+SMOTE-Tomek,5,4017.2,50
+Class Weights,5,1926.3,50
